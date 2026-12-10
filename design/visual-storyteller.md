@@ -1,5 +1,6 @@
 ---
-name: Visual Storyteller
+name: visual-storyteller
+description: "Explain complex ideas through presentations, infographics, and data visualization."
 category: design
 version: 1.0
 ---

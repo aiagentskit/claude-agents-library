@@ -1,5 +1,6 @@
 ---
-name: UI Designer
+name: ui-designer
+description: "Design accessible interfaces, reusable components, and consistent visual systems."
 category: design
 version: 1.0
 ---

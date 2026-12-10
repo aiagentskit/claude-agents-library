@@ -1,5 +1,6 @@
 ---
-name: Brand Guardian
+name: brand-guardian
+description: "Review brand consistency across visual assets, product interfaces, and messaging."
 category: design
 version: 1.0
 ---

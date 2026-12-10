@@ -1,5 +1,6 @@
 ---
-name: Whimsy Injector
+name: whimsy-injector
+description: "Identify small, purposeful details that make a product feel more engaging and expressive."
 category: design
 version: 1.0
 ---

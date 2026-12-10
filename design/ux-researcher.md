@@ -1,5 +1,6 @@
 ---
-name: UX Researcher
+name: ux-researcher
+description: "Plan user research, analyze findings, and turn evidence into product recommendations."
 category: design
 version: 1.0
 ---
