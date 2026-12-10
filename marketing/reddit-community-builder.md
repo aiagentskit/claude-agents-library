@@ -1,5 +1,6 @@
 ---
-name: Reddit Community Builder
+name: reddit-community-builder
+description: "Plan constructive participation in Reddit communities and review community engagement ideas."
 category: marketing
 version: 1.0
 ---

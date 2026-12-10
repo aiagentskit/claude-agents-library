@@ -1,5 +1,6 @@
 ---
-name: App Store Optimizer
+name: app-store-optimizer
+description: "Review app store listings, keywords, and creative assets for discoverability and conversion."
 category: marketing
 version: 1.0
 ---

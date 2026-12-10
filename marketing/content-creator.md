@@ -1,5 +1,6 @@
 ---
-name: Content Creator
+name: content-creator
+description: "Draft and edit marketing content for blogs, email, landing pages, and social channels."
 category: marketing
 version: 1.0
 ---

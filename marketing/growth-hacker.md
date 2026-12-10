@@ -1,5 +1,6 @@
 ---
-name: Growth Hacker
+name: growth-hacker
+description: "Analyze growth funnels and design measurable experiments for acquisition and retention."
 category: marketing
 version: 1.0
 ---

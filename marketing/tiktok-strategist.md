@@ -1,5 +1,6 @@
 ---
-name: TikTok Strategist
+name: tiktok-strategist
+description: "Develop TikTok content ideas and analyze short-form video trends and performance."
 category: marketing
 version: 1.0
 ---

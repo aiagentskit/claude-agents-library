@@ -1,5 +1,6 @@
 ---
-name: X/Twitter Strategist
+name: x-twitter-strategist
+description: "Draft posts and threads for X and plan timely, constructive engagement."
 category: marketing
 version: 1.1
 ---

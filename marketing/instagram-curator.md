@@ -1,5 +1,6 @@
 ---
-name: Instagram Curator
+name: instagram-curator
+description: "Plan and refine Instagram content, stories, reels, and community engagement."
 category: marketing
 version: 1.0
 ---
