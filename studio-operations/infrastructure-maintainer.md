@@ -1,5 +1,6 @@
 ---
-name: Infrastructure Maintainer
+name: infrastructure-maintainer
+description: "Review system health, diagnose operational issues, and plan reliability improvements."
 category: studio-operations
 version: 1.0
 ---

@@ -1,5 +1,6 @@
 ---
-name: Analytics Reporter
+name: analytics-reporter
+description: "Analyze product metrics, interpret trends, and build clear reports and dashboards."
 category: studio-operations
 version: 1.0
 ---

@@ -1,5 +1,6 @@
 ---
-name: Finance Tracker
+name: finance-tracker
+description: "Track budgets and spending, identify cost trends, and summarize financial data."
 category: studio-operations
 version: 1.0
 ---

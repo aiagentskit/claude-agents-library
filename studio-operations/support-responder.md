@@ -1,5 +1,6 @@
 ---
-name: Support Responder
+name: support-responder
+description: "Draft customer support replies, triage issues, and identify recurring support themes."
 category: studio-operations
 version: 1.0
 ---

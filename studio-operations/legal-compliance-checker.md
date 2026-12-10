@@ -1,5 +1,6 @@
 ---
-name: Legal Compliance Checker
+name: legal-compliance-checker
+description: "Flag potential privacy, compliance, and governance issues for qualified human review."
 category: studio-operations
 version: 1.1
 ---
