@@ -5,9 +5,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Agents](https://img.shields.io/badge/Agents-34-green.svg)](#the-agents)
 [![Categories](https://img.shields.io/badge/Categories-7-orange.svg)](#categories)
-[![Version](https://img.shields.io/badge/Version-1.2-blue.svg)](#version-history)
 
-**34 Production-Ready AI Agents for Claude** — Copy, paste, and customize for any professional role
+**34 reusable agent prompts for Claude Code and Claude Chat**
 
 [Quick Start](#quick-start) •
 [Find an Agent](#-quick-agent-finder) •
@@ -20,9 +19,31 @@
 
 ---
 
+## Quick Start
+
+**Claude Code**
+
+1. With Claude Code and Git installed, run these commands from your project root. If you already have the library cloned, use that checkout in the copy command.
+
+   ```bash
+   git clone https://github.com/aiagentskit/claude-agents-library.git ../claude-agents-library
+   mkdir -p .claude/agents
+   cp ../claude-agents-library/engineering/frontend-developer.md .claude/agents/
+   claude
+   ```
+
+2. In Claude Code, try this prompt. The agent should return a bulleted review of the markup.
+
+   > Use the frontend-developer subagent to review this button for accessibility and suggest a fix: `<button><svg aria-hidden="true"></svg></button>`
+
+Claude Code reads the agent's `name` and `description` from its YAML frontmatter. Copy additional files from [the catalog](#the-agents) into `.claude/agents/` for one project or `~/.claude/agents/` for personal use across projects. If an agent does not appear, restart Claude Code from the project root. [Claude Code subagent documentation](https://code.claude.com/docs/en/sub-agents)
+
+**Claude Chat**
+
+Open an agent's Markdown file, paste its instructions into a conversation, and add your task. For example, use the [Backend Architect](engineering/backend-architect.md) prompt to review an API design.
+
 ## 📖 Table of Contents
 
-- [What's New](#-whats-new-in-v12-january-16-2026)
 - [What is This?](#what-is-this)
 - [Why Use Agents?](#why-use-agents)
 - [Quick Agent Finder](#-quick-agent-finder)
@@ -33,20 +54,8 @@
 - [Cost Optimization](#-cost-optimization)
 - [Customization](#customization)
 - [Contributing](#contributing)
-- [Resources](#resources)
 
 ---
-
-## 🆕 What's New in v1.2 (January 16, 2026)
-
-> [!NOTE]
-> Latest update brings powerful new features for cost optimization and productivity!
-
-- ✅ **7 MCP Integration Patterns** — Copy-paste workflows with code examples
-- ✅ **Model Selection Matrix** — 30+ task-specific recommendations with costs
-- ✅ **Agent Selection Guide** — Find agents by role, task, or team size
-- ✅ **Cost Optimization** — Save up to 82% on Claude API costs
-- ✅ **Time Savings Data** — 40+ documented efficiency gains
 
 ## What is This?
 
@@ -95,20 +104,17 @@ creating high-converting copy for B2B SaaS companies...
 | **Designer (UI/UX)** | UI Designer, UX Researcher | Brand Guardian, Visual Storyteller |
 | **DevOps Engineer** | DevOps Automator, Infrastructure Maintainer | Backend Architect, Performance Benchmarker |
 
-**See full selection guide:** [AGENT-SELECTION-GUIDE.md](./AGENT-SELECTION-GUIDE.md)
-
 ### By Common Task
 
-| Task | Best Agent | Time Savings |
-|------|------------|--------------|
-| Write code for new feature | Frontend/Backend Developer | 40-60% |
-| Review PR/code changes | Frontend/Backend Developer | 50-70% |
-| Design system architecture | Backend Architect | 60-75% |
-| Write marketing copy | Content Creator | 55-70% |
-| Analyze user feedback | Feedback Synthesizer | 70-80% |
-| Create data dashboard | Analytics Reporter | 60-75% |
+| Task | Agent |
+|---|---|
+| Review a web interface | [Frontend Developer](engineering/frontend-developer.md) |
+| Design an API or data model | [Backend Architect](engineering/backend-architect.md) |
+| Write marketing copy | [Content Creator](marketing/content-creator.md) |
+| Synthesize user feedback | [Feedback Synthesizer](product/feedback-synthesizer.md) |
+| Create a data dashboard | [Analytics Reporter](studio-operations/analytics-reporter.md) |
 
-**See 20+ more tasks:** [AGENT-SELECTION-GUIDE.md](./AGENT-SELECTION-GUIDE.md)
+[Browse the full catalog](#the-agents).
 
 ## Categories
 
@@ -200,93 +206,13 @@ creating high-converting copy for B2B SaaS companies...
 
 </details>
 
-## Quick Start
-
-### 1. Using with Claude Code
-
-Create the agent directory in your project:
-
-```bash
-mkdir -p .claude/agents
-cp -r ./engineering ./.claude/agents/
-cp -r ./product ./.claude/agents/
-# ... or copy specific agents you need
-```
-
-Reference in your `CLAUDE.md`:
-
-```markdown
-# Project Agents
-
-## Active Agents
-- [Frontend Developer](.claude/agents/engineering/frontend-developer.md)
-- [UI Designer](.claude/agents/design/ui-designer.md)
-```
-
-### 2. Using with Claude Chat
-
-Copy the agent content and paste it as context:
-
-> "Acting as the Backend Architect agent, design a database schema for a multi-tenant SaaS app."
-
-### 3. Combining Multiple Agents
-
-For complex work, reference multiple agents:
-
-> "Using both the Growth Hacker and Analytics Reporter agents, analyze our funnel data and propose experiments."
-
 ## 🔗 MCP Integration
 
-These agents work great with [Claude's Model Context Protocol (MCP)](https://docs.anthropic.com/claude/docs/model-context-protocol). 
-
-### Quick MCP Examples
-
-| Agent | MCP Server | Enhancement | Time Savings |
-|-------|-----------|-------------|--------------|
-| Backend Architect | Database MCP | Direct schema analysis | 70% |
-| Frontend Developer | Filesystem + GitHub MCP | Component development + PR | 60% |
-| DevOps Automator | GitHub MCP | Automated PR reviews | 65% |
-| Analytics Reporter | Database MCP (read-only) | Real-time dashboards | 80% |
-| Content Creator | Browser + Filesystem MCP | Research + drafting | 60% |
-
-**Get 7 complete MCP workflows:** [MCP-INTEGRATION-GUIDE.md](./MCP-INTEGRATION-GUIDE.md)
-
-### Basic MCP Setup
-
-```json
-{
-  "mcpServers": {
-    "filesystem": {
-      "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/project"]
-    },
-    "github": {
-      "command": "npx",
-      "args": ["-y", "@modelcontextprotocol/server-github"],
-      "env": {"GITHUB_TOKEN": "your_token"}
-    }
-  }
-}
-```
+Claude Code can connect subagents to additional tools through the Model Context Protocol. For example, an analytics reporter can use a read-only data source to investigate a metric. The agent files work with Claude Code's available tools by default. Configure any additional servers for your project using the [Claude Code MCP guide](https://code.claude.com/docs/en/mcp).
 
 ## 💰 Cost Optimization
 
-> [!IMPORTANT]
-> Using agents efficiently can save **up to 82%** on Claude API costs!
-
-| Strategy | Savings | How |
-|----------|---------|-----|
-| **Prompt Caching** | 90% | Cache agent definitions in system prompt |
-| **Model Selection** | 82% | Use Haiku for simple tasks, Opus only when needed |
-| **Batch Processing** | 70% | Process multiple items in one request |
-| **Smart Context** | 99% | Include only relevant code/data |
-
-**Example Monthly Costs:**
-- Always using Opus: ~$2,400/month
-- Optimized strategy: ~$430/month
-- **💰 Savings: 82%** ($1,970/month)
-
-**Get full cost guide:** [MODEL-SELECTION-GUIDE.md](./MODEL-SELECTION-GUIDE.md)
+Choose a model based on the complexity of the task. Try a faster model for routine classification or summarization, and compare model quality on a representative task before switching more complex workflows. See [Claude Code model configuration](https://code.claude.com/docs/en/model-config) for available options.
 
 ## Customization
 
@@ -296,14 +222,6 @@ These agents are starting points. Customize by:
 2. **Adjusting tone** — Make more formal or casual
 3. **Expanding skills** — Add tools specific to your workflow
 4. **Linking agents** — Update related agents for your team
-
-## Version History
-
-| Version | Date | Changes |
-|---------|------|---------|
-| **v1.2** | Jan 16, 2026 | Added MCP patterns, model selection matrix, agent selection guide, cost optimization |
-| **v1.1** | Jan 13, 2026 | MCP integration basics, Claude best practices, EU AI Act compliance |
-| **v1.0** | Nov 25, 2025 | Initial release with 34 agents across 7 categories |
 
 ## Contributing
 
@@ -326,6 +244,6 @@ MIT License — See [LICENSE](LICENSE) for details.
 
 Created by [The Vibe Coder](https://x.com/quantumaidev) — Your guide to building with AI agents
 
-📚 [Learn more at AIAgentsKit.com](https://www.aiagentskit.com) | ⭐ [Star this repo](../../stargazers) | [⬆ Back to Top](#-claude-agents-library)
+📚 [Learn more at AIAgentsKit.com](https://www.aiagentskit.com) | ⭐ [Star this repo](https://github.com/aiagentskit/claude-agents-library/stargazers) | [⬆ Back to Top](#-claude-agents-library)
 
 </div>

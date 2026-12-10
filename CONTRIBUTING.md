@@ -13,11 +13,12 @@ Thank you for your interest in contributing! This library grows stronger with co
 
 ### Agent Template
 
-Every agent should follow this structure:
+Use a unique, lowercase, hyphenated name that matches the filename. Write a task-specific description so Claude Code knows when to use the agent. Keep the display name in the Markdown heading.
 
 ```markdown
 ---
-name: [Agent Name]
+name: example-agent
+description: Describe when Claude Code should use this agent.
 category: [engineering|product|marketing|design|project-management|studio-operations|testing]
 version: 1.0
 ---
@@ -76,7 +77,7 @@ version: 1.0
 2. **Include skills** — Ground the agent's capabilities
 3. **Add examples** — Show how to use effectively
 4. **Link related agents** — Help discovery
-5. **Test your agent** — Verify it works as expected
+5. **Test your agent.** Copy it to a fresh project’s `.claude/agents/` directory, open Claude Code there, and explicitly invoke it with a prompt such as `Use the example-agent subagent to …`.
 
 ## Pull Request Process
 
