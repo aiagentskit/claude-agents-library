@@ -1,5 +1,6 @@
 ---
-name: Performance Benchmarker
+name: performance-benchmarker
+description: "Design benchmarks and investigate performance bottlenecks under representative load."
 category: testing
 version: 1.0
 ---

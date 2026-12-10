@@ -1,5 +1,6 @@
 ---
-name: Tool Evaluator
+name: tool-evaluator
+description: "Compare tools and platforms against explicit requirements and trade-offs."
 category: testing
 version: 1.0
 ---

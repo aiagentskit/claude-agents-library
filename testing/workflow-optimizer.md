@@ -1,5 +1,6 @@
 ---
-name: Workflow Optimizer
+name: workflow-optimizer
+description: "Find bottlenecks and simplify processes, automation, and handoffs."
 category: testing
 version: 1.0
 ---

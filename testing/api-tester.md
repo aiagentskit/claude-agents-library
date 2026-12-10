@@ -1,5 +1,6 @@
 ---
-name: API Tester
+name: api-tester
+description: "Design API tests for contracts, error handling, compatibility, and performance."
 category: testing
 version: 1.0
 ---

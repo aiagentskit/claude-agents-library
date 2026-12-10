@@ -1,5 +1,6 @@
 ---
-name: Test Results Analyzer
+name: test-results-analyzer
+description: "Analyze test failures, identify recurring patterns, and improve test coverage."
 category: testing
 version: 1.0
 ---
