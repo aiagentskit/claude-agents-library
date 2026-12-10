@@ -1,5 +1,6 @@
 ---
-name: Sprint Prioritizer
+name: sprint-prioritizer
+description: "Rank backlog items and make sprint planning trade-offs explicit."
 category: product
 version: 1.0
 ---

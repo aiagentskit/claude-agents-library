@@ -1,5 +1,6 @@
 ---
-name: Trend Researcher
+name: trend-researcher
+description: "Research market trends, competitors, and emerging technologies to inform decisions."
 category: product
 version: 1.0
 ---

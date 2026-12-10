@@ -1,5 +1,6 @@
 ---
-name: Feedback Synthesizer
+name: feedback-synthesizer
+description: "Group user feedback into themes, identify recurring problems, and summarize product implications."
 category: product
 version: 1.0
 ---
