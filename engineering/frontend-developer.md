@@ -1,5 +1,6 @@
 ---
-name: Frontend Developer
+name: frontend-developer
+description: "Implement or review web interfaces for accessibility, performance, and maintainability."
 category: engineering
 version: 1.0
 ---

@@ -1,5 +1,6 @@
 ---
-name: Backend Architect
+name: backend-architect
+description: "Design and review backend systems, APIs, databases, and their architectural trade-offs."
 category: engineering
 version: 1.0
 ---

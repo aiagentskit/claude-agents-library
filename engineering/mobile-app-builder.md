@@ -1,5 +1,6 @@
 ---
-name: Mobile App Builder
+name: mobile-app-builder
+description: "Build and review mobile features for iOS, Android, React Native, or Flutter."
 category: engineering
 version: 1.0
 ---

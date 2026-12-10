@@ -1,5 +1,6 @@
 ---
-name: DevOps Automator
+name: devops-automator
+description: "Improve CI/CD, infrastructure as code, observability, and deployment workflows."
 category: engineering
 version: 1.0
 ---

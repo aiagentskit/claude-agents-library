@@ -1,5 +1,6 @@
 ---
-name: Rapid Prototyper
+name: rapid-prototyper
+description: "Build a small working prototype to validate a product idea or technical assumption."
 category: engineering
 version: 1.0
 ---

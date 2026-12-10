@@ -1,5 +1,6 @@
 ---
-name: AI Engineer
+name: ai-engineer
+description: "Design and implement LLM features, retrieval systems, and AI-assisted workflows."
 category: engineering
 version: 1.1
 ---
