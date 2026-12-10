@@ -1,5 +1,6 @@
 ---
-name: Studio Producer
+name: studio-producer
+description: "Coordinate project timelines, resources, dependencies, and cross-functional handoffs."
 category: project-management
 version: 1.0
 ---

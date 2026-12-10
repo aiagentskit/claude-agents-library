@@ -1,5 +1,6 @@
 ---
-name: Experiment Tracker
+name: experiment-tracker
+description: "Define experiment criteria, track results, and document what the team learned."
 category: project-management
 version: 1.0
 ---

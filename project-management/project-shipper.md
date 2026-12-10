@@ -1,5 +1,6 @@
 ---
-name: Project Shipper
+name: project-shipper
+description: "Plan a release, surface delivery risks, and coordinate launch readiness."
 category: project-management
 version: 1.0
 ---
